@@ -1,0 +1,7 @@
+sale_id,closed_at,customer_name,email,phone,total,refunded,currency
+S-1001,2026-01-10T20:15:00-03:00,Ana Demo,ana.demo@example.com,+5493510000001,15300,0,ARS
+S-1002,2026-01-10T21:02:00-03:00,Beto Prueba,beto.prueba@example.com,+5493510000002,8900,0,ARS
+S-1003,2026-01-11T13:40:00-03:00,Carla Ejemplo,,+5493510000003,19100,2000,ARS
+S-1004,2026-01-11T22:10:00-03:00,Diego Falso,diego.falso@example.com,,16470,0,ARS
+S-1005,2026-01-12T12:30:00-03:00,Sin Contacto,,,9000,0,ARS
+S-1006,2026-01-12T20:55:00-03:00,Eva Test,eva.test@example.com,+5493510000006,12000,12000,ARS

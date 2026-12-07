@@ -1,0 +1,7 @@
+.env
+*.env
+data/*
+!data/sample_sales.csv
+*.pem
+__pycache__/
+.pytest_cache/

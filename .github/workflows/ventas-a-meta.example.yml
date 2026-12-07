@@ -1,0 +1,15 @@
+# EJEMPLO: renombrar a ventas-a-meta.yml y crear los secretos en Settings → Secrets → Actions.
+# Nunca escribas claves en este archivo.
+name: Ventas a Meta
+on:
+  schedule: [{cron: "0 8 * * *"}]
+  workflow_dispatch:
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tu_script.py
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_DATASET_ID: ${{ secrets.META_DATASET_ID }}
