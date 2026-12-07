@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tu_script.py
+      - run: python3 main.py --archivo ventas.csv --enviar   # reemplazá ventas.csv por tu fuente de datos
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           META_DATASET_ID: ${{ secrets.META_DATASET_ID }}
